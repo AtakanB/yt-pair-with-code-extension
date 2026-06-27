@@ -31,3 +31,13 @@ YouTube TV exposes a lounge API where any client can join a screen session using
 5. The Cast button will appear in the YouTube player. Click it to start a cast session — playback controls will now also control your TV.
 
 > The popup only works when a YouTube tab is active. If you open it on a non-YouTube page, a message is shown instead.
+
+---
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0**.
+
+The lounge API client (`lib/ytlounge.js`) is derived from [pyytlounge](https://github.com/FabioGNR/pyytlounge) by [FabioGNR](https://github.com/FabioGNR), which is also released under the GPL v3. In accordance with the GPL, this project is distributed under the same license.
+
+See the full license text at <https://www.gnu.org/licenses/gpl-3.0.html>.

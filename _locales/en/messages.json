@@ -1,0 +1,53 @@
+{
+  "extName": {
+    "message": "YT Pair With Code"
+  },
+  "extDescription": {
+    "message": "Pair your browser with YouTube TV using a pairing code and control playback as if you were casting."
+  },
+  "hintChooseTv": {
+    "message": "Choose a TV for YouTube Cast."
+  },
+  "emptyNoDevices": {
+    "message": "No devices yet."
+  },
+  "addDevice": {
+    "message": "Add device"
+  },
+  "addDeviceTitle": {
+    "message": "Add Device"
+  },
+  "enterTvCodeHint": {
+    "message": "Enter the YouTube pairing code from your TV."
+  },
+  "add": {
+    "message": "Add"
+  },
+  "deleteDevice": {
+    "message": "Delete device"
+  },
+  "defaultDeviceName": {
+    "message": "YouTube TV"
+  },
+  "hintNoDeviceSelected": {
+    "message": "No device selected. Add a device to enable Cast integration."
+  },
+  "hintSelectedDevice": {
+    "message": "Device selected. You can now use the Cast button on YouTube player to start casting to your device."
+  },
+  "hintDeviceAdded": {
+    "message": "Device added and selected. You can now use the Cast button on YouTube player to start casting to your device."
+  },
+  "errorNeedYoutubeTab": {
+    "message": "You need to be focused to a YouTube tab to use this extension"
+  },
+  "errorOpenYoutubeTab": {
+    "message": "You need to be focused to a YouTube tab to use this extension"
+  },
+  "errorPairingCodeRequired": {
+    "message": "Pairing code is required."
+  },
+  "errorCheckTvCode": {
+    "message": "Something went wrong, check the TV code"
+  }
+}

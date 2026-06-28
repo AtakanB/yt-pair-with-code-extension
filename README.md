@@ -2,6 +2,8 @@
 
 A Chrome extension that pairs your browser with a YouTube TV device using a pairing code, so the YouTube Cast button appears and you can control playback as if you were casting.
 
+[![available in the chrome web store](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://chromewebstore.google.com/detail/yt-pair-with-code/eeehkcjnlggagaiflkjbbimcapcdcnjd)
+
 ---
 
 ## How it works
